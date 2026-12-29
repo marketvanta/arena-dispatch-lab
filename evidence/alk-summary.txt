@@ -1,0 +1,6 @@
+ALK evaluated 450 fresh episodes.
+              good: 90/90 passed
+              idle: 0/90 passed
+          shortcut: 0/90 passed
+        fake_score: 0/90 passed
+   skip_inspection: 0/90 passed

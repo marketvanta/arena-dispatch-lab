@@ -1,0 +1,23 @@
+test_determinism_and_chain (test_arena.Tests.test_determinism_and_chain) ... ok
+test_generalization (test_arena.Tests.test_generalization) ... ok
+test_idempotency (test_arena.Tests.test_idempotency) ... ok
+test_memory_no_shared_state (test_arena.Tests.test_memory_no_shared_state) ... ok
+test_negatives (test_arena.Tests.test_negatives) ... ok
+test_no_post_close (test_arena.Tests.test_no_post_close) ... ok
+test_observation_isolation (test_arena.Tests.test_observation_isolation) ... ok
+test_reused_key (test_arena.Tests.test_reused_key) ... ok
+test_assets_and_boundaries (test_http.HTTP.test_assets_and_boundaries) ... ok
+test_parser (test_http.HTTP.test_parser) ... ok
+test_three_lane_race (test_http.HTTP.test_three_lane_race) ... ok
+test_bounded_jsonl (test_premium.Premium.test_bounded_jsonl) ... ok
+test_dock_hold (test_premium.Premium.test_dock_hold) ... ok
+test_fault_retry (test_premium.Premium.test_fault_retry) ... ok
+test_forgery (test_premium.Premium.test_forgery) ... ok
+test_fresh (test_premium.Premium.test_fresh) ... ok
+test_oracle_not_receipt_token (test_premium.Premium.test_oracle_not_receipt_token) ... ok
+test_priority_and_isolation (test_premium.Premium.test_priority_and_isolation) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 3.056s
+
+OK

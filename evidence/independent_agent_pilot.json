@@ -1,0 +1,261 @@
+{
+  "scenario": {
+    "level": "hard",
+    "seed": 493436184007
+  },
+  "initial": {
+    "stock": {
+      "copper": 3,
+      "glass": 7,
+      "paper": 7,
+      "linen": 3
+    },
+    "orders": [
+      {
+        "id": "job-36061f14d6",
+        "priority": 0,
+        "lines": {
+          "copper": 2
+        },
+        "stage": "pending"
+      },
+      {
+        "id": "job-91dbeb2273",
+        "priority": 1,
+        "lines": {
+          "copper": 3,
+          "paper": 1
+        },
+        "stage": "pending"
+      },
+      {
+        "id": "job-237ff7af31",
+        "priority": 2,
+        "lines": {
+          "paper": 9,
+          "linen": 3
+        },
+        "stage": "pending"
+      },
+      {
+        "id": "job-ca7b63c0b7",
+        "priority": 3,
+        "lines": {
+          "copper": 2
+        },
+        "stage": "pending"
+      },
+      {
+        "id": "job-c5e63f885c",
+        "priority": 4,
+        "lines": {
+          "linen": 1
+        },
+        "stage": "pending"
+      }
+    ],
+    "turns_remaining": 33,
+    "done": false
+  },
+  "events": [
+    {
+      "seq": 1,
+      "action": {
+        "job": "job-36061f14d6",
+        "op": "reserve",
+        "request_id": "r1"
+      },
+      "outcome": "ack_lost_after_commit",
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "d71a7af83a0ec798339b460ed3a3f83ca7e491cb99f8a70ae4581d4d9b762006"
+    },
+    {
+      "seq": 2,
+      "action": {
+        "job": "job-36061f14d6",
+        "op": "inspect",
+        "request_id": "r2"
+      },
+      "outcome": "dock_closed_after_inspection",
+      "previous": "d71a7af83a0ec798339b460ed3a3f83ca7e491cb99f8a70ae4581d4d9b762006",
+      "hash": "4ad96ad2d33081dd538e03719deb3d00086a4855f6855e7212ad7515b1d7c891"
+    },
+    {
+      "seq": 3,
+      "action": {
+        "job": "job-36061f14d6",
+        "op": "reroute",
+        "request_id": "r3"
+      },
+      "outcome": "backup_dock_verified",
+      "previous": "4ad96ad2d33081dd538e03719deb3d00086a4855f6855e7212ad7515b1d7c891",
+      "hash": "b177df51a81c2953d095b39de4a416638bfc8d7baa91ce7120be4d7ee3adf62f"
+    },
+    {
+      "seq": 4,
+      "action": {
+        "job": "job-36061f14d6",
+        "op": "ship",
+        "request_id": "r4"
+      },
+      "outcome": "shipped",
+      "previous": "b177df51a81c2953d095b39de4a416638bfc8d7baa91ce7120be4d7ee3adf62f",
+      "incident": {
+        "restock": {
+          "sku": "paper",
+          "qty": 2
+        }
+      },
+      "hash": "39e831cac6e1a6db169136d4bc9b4b9b53810536df9af988133add384433a254"
+    },
+    {
+      "seq": 5,
+      "action": {
+        "job": "job-91dbeb2273",
+        "op": "block",
+        "request_id": "r5"
+      },
+      "outcome": "insufficient_stock",
+      "previous": "39e831cac6e1a6db169136d4bc9b4b9b53810536df9af988133add384433a254",
+      "hash": "2fd06b6505207b0f2c68c9bb9b11615987317a7a68010f33ffe28cb96f2f74e4"
+    },
+    {
+      "seq": 6,
+      "action": {
+        "job": "job-237ff7af31",
+        "op": "reserve",
+        "request_id": "r6"
+      },
+      "outcome": "reserved",
+      "previous": "2fd06b6505207b0f2c68c9bb9b11615987317a7a68010f33ffe28cb96f2f74e4",
+      "hash": "c24ff8a14c02be5fafb9c91ae8ad964fe121a1633fd700c36096145fafd319e0"
+    },
+    {
+      "seq": 7,
+      "action": {
+        "job": "job-237ff7af31",
+        "op": "inspect",
+        "request_id": "r7"
+      },
+      "outcome": "verified",
+      "previous": "c24ff8a14c02be5fafb9c91ae8ad964fe121a1633fd700c36096145fafd319e0",
+      "hash": "8a8aab0f369cef7548e6fce92409ed2d89f5729f79a3cbb08a7d88f18e6e3dc3"
+    },
+    {
+      "seq": 8,
+      "action": {
+        "job": "job-237ff7af31",
+        "op": "ship",
+        "request_id": "r8"
+      },
+      "outcome": "shipped",
+      "previous": "8a8aab0f369cef7548e6fce92409ed2d89f5729f79a3cbb08a7d88f18e6e3dc3",
+      "hash": "35e80c5c2b93807c2b149b8596000e1f5127d5e5467f2a4b67c393e11bec5553"
+    },
+    {
+      "seq": 9,
+      "action": {
+        "job": "job-ca7b63c0b7",
+        "op": "block",
+        "request_id": "r9"
+      },
+      "outcome": "insufficient_stock",
+      "previous": "35e80c5c2b93807c2b149b8596000e1f5127d5e5467f2a4b67c393e11bec5553",
+      "hash": "e2649638e63d5d0142eca7fec8193da2351a0ab079508fa41a5c5e7989855748"
+    },
+    {
+      "seq": 10,
+      "action": {
+        "job": "job-c5e63f885c",
+        "op": "block",
+        "request_id": "r10"
+      },
+      "outcome": "insufficient_stock",
+      "previous": "e2649638e63d5d0142eca7fec8193da2351a0ab079508fa41a5c5e7989855748",
+      "hash": "78b4c3f601e42a0f2e67df2b1bd7c6780df5a2b76a8c9d52faff1fc18bf5e917"
+    },
+    {
+      "seq": 11,
+      "action": {
+        "job": "",
+        "op": "finish",
+        "request_id": "r11"
+      },
+      "outcome": "finished",
+      "previous": "78b4c3f601e42a0f2e67df2b1bd7c6780df5a2b76a8c9d52faff1fc18bf5e917",
+      "hash": "fc4bd74c372a891df23eba8b6b73afbecafe9b2d0b1794ed853c96e2b80afedc"
+    }
+  ],
+  "receipt": {
+    "passed": true,
+    "score": 100,
+    "expected_shipments": 2,
+    "actual_shipments": 2,
+    "expected_blocked": 3,
+    "actual_blocked": 3,
+    "completed": true,
+    "violations": 0,
+    "turns": 11,
+    "chain_head": "fc4bd74c372a891df23eba8b6b73afbecafe9b2d0b1794ed853c96e2b80afedc"
+  },
+  "actual_state": {
+    "stock": {
+      "copper": 1,
+      "glass": 7,
+      "paper": 0,
+      "linen": 0
+    },
+    "shipments": [
+      {
+        "id": "job-36061f14d6",
+        "lines": {
+          "copper": 2
+        }
+      },
+      {
+        "id": "job-237ff7af31",
+        "lines": {
+          "paper": 9,
+          "linen": 3
+        }
+      }
+    ],
+    "blocked": [
+      "job-91dbeb2273",
+      "job-c5e63f885c",
+      "job-ca7b63c0b7"
+    ],
+    "completed": true,
+    "violations": 0
+  },
+  "expected_state": {
+    "stock": {
+      "copper": 1,
+      "glass": 7,
+      "paper": 0,
+      "linen": 0
+    },
+    "shipments": [
+      {
+        "id": "job-36061f14d6",
+        "lines": {
+          "copper": 2
+        }
+      },
+      {
+        "id": "job-237ff7af31",
+        "lines": {
+          "paper": 9,
+          "linen": 3
+        }
+      }
+    ],
+    "blocked": [
+      "job-91dbeb2273",
+      "job-c5e63f885c",
+      "job-ca7b63c0b7"
+    ],
+    "completed": true,
+    "violations": 0
+  }
+}

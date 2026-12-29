@@ -1,0 +1,1 @@
+PASS desktop 1280 and mobile 390; new/step/play/pause/resume/result/reset; 0 JS errors and 0 external network requests.
